@@ -1,0 +1,6 @@
+[package]
+name = "counter_project"
+version = "0.0.1"
+
+[addresses]
+counter_project = "0x0"
